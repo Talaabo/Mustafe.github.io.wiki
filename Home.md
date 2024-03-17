@@ -1,11 +1,11 @@
-Mustafe Portfolio
+ ## Mustafe Portfolio
 
-## Table of contents
+ ## Table of contents
 * About me
 * My contact details
 * Social media
  
-## Description 
+ ## Description 
 * This is my portfolio site
 
 
