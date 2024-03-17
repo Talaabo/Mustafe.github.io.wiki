@@ -5,14 +5,14 @@
  
 ## Table of content
  * Home page
- * My contact details
- * Social media
  
  ## Description 
  * This is my portfolio site visit Mustafe.github.io for further information
- ## Usage
+ 
+## Usage
  * Feel free to share with us your comments.
- ## Credits
+ 
+## Credits
  @ 2024 Mustafe, all rights reserved
  
 
