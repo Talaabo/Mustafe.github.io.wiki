@@ -2,17 +2,15 @@
    
   *Welcome to my wiki page! Here, you'll find a wealth of information on a variety of topics, 
     from technology to literature. Feel free to explore and learn something new!
- 
-## Table of content
+  Table of content
  * Home page
  
- ## Description 
+  Description 
  * This is my portfolio site visit Mustafe.github.io for further information
- 
-## Usage
+ Usage
  * Feel free to share with us your comments.
  
-## Credits
+ Credits
  @ 2024 Mustafe, all rights reserved
  
 
