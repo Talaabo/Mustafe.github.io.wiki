@@ -5,7 +5,7 @@
    * Welcome to my wiki page! Here, you'll find a wealth of information on a variety of topics, 
     from technology to literature. Feel free to explore and learn something new!
   
- Table of content
+  ## Table of content
    * Home page (Wiki page)
  
  ##  Description 
